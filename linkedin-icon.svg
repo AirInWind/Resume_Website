@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="linkedinTitle">
+  <title id="linkedinTitle">LinkedIn</title>
+  <rect width="64" height="64" rx="8" fill="#0a66c2"/>
+  <rect x="10" y="24" width="10" height="30" fill="#ffffff"/>
+  <circle cx="15" cy="15" r="5" fill="#ffffff"/>
+  <path fill="#ffffff" d="M28 24h9v4.1h.13c1.26-2.39 4.34-4.91 8.94-4.91 9.56 0 11.33 6.29 11.33 14.47V54h-10V39.64c0-3.43-.06-7.84-4.78-7.84-4.79 0-5.52 3.74-5.52 7.59V54H28V24z"/>
+</svg>
