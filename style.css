@@ -1,0 +1,95 @@
+.small-image{
+    max-width: 50px;
+}
+
+.profile-image{
+    max-width: 150px;
+}  
+
+.top-heading{
+    color:rgb(100, 0, 255);
+}
+
+.hobby-page{
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #222222;
+    margin: 0;
+}
+
+.hobby-page .page{
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    border: 1px solid #d8d8d8;
+    padding: 20px;
+}
+
+.hobby-page .title{
+    text-align: center;
+    color: #1f4e79;
+}
+
+.hobby-page .intro{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hobby-page .flex-section{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.hobby-page .box{
+    flex: 1;
+    min-width: 250px;
+    background-color: #f2f6fb;
+    border: 1px solid #c9d9ea;
+    padding: 15px;
+}
+
+.hobby-page .volleyball-icon{
+    display: block;
+    text-align: center;
+    font-size: 48px;
+    margin: 10px auto 20px auto;
+}
+
+.hobby-page img{
+    max-width: 100%;
+    border: 2px solid #c9d9ea;
+}
+
+.hobby-page video{
+    width: 100%;
+    border: 2px solid #c9d9ea;
+    background-color: #eeeeee;
+}
+
+.hobby-page form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hobby-page input,
+.hobby-page select,
+.hobby-page textarea,
+.hobby-page button{
+    padding: 8px;
+    font-size: 14px;
+}
+
+.hobby-page button{
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+}
+
+.hobby-page .footer-link{
+    text-align: center;
+    margin-top: 20px;
+}
